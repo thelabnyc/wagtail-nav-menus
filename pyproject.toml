@@ -30,7 +30,7 @@ dev = [
     "django-stubs (==6.1.2)",
     "djangorestframework-stubs (==3.18.2)",
     "tox-uv>=1.37.10",
-    "coverage>=7.17.5",
+    "coverage>=7.18.0",
 ]
 
 [tool.hatch.build.targets.wheel]
